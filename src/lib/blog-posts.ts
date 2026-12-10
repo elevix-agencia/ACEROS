@@ -20,6 +20,153 @@ export function formatBlogDate(date: string) {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'tubos-centrifugados-ou-tubos-soldados-quando-escolher',
+    titulo: 'Tubos centrifugados ou tubos soldados: quando escolher cada um',
+    descricao:
+      'Tubo centrifugado ou soldado? Veja as diferenças de fabricação, temperatura, pressão e custo, e quando cada um compensa em fornos e processos industriais.',
+    categoria: 'Processo',
+    tempoLeitura: '9 min',
+    dataPublicacao: '2026-12-10',
+    imagem: '/images/aceros/generated/blog-tubos-centrifugados-ou-soldados-sao-paulo-aceros.jpg',
+    imagemAlt: 'Dois tubos de aço inox lado a lado em uma bancada de fábrica, um centrifugado e usinado e outro soldado com o cordão de solda visível',
+    keywords: ['tubo centrifugado', 'tubo soldado', 'tubo de aço inox sob medida', 'fundição centrífuga', 'tubo para forno', 'tubos centrifugados ou soldados'],
+    conteudo: `
+<p>Quem especifica <strong>tubos para fornos, trocadores de calor e processos térmicos</strong> costuma comparar duas opções: o tubo de fundição centrífuga e o tubo soldado, feito a partir de chapa ou tira. Os dois têm lugar na indústria, mas cada um se comporta de um jeito em temperatura, pressão, desgaste e prazo de entrega.</p>
+
+<p>Escolher só pelo preço de compra é um erro comum. Um tubo que falha antes do previsto gera parada de linha, retrabalho e perda de produção, e isso costuma custar mais do que a diferença entre as duas opções. Neste artigo, explicamos como cada tubo é fabricado, onde estão as diferenças reais e quando cada um costuma ser a melhor escolha.</p>
+
+<h2>Como é fabricado um tubo centrifugado</h2>
+
+<p>Na <a href="/blog/fundicao-centrifugada-vantagens">fundição centrífuga</a>, o aço líquido é vazado em um molde cilíndrico que gira em alta rotação. A força centrífuga empurra o metal contra a parede do molde, onde ele solidifica e forma uma peça tubular sem costura. Como o material solidifica de fora para dentro, as impurezas e as inclusões mais leves tendem a se concentrar na superfície do diâmetro interno.</p>
+
+<p>Depois do vazamento, a peça é usinada conforme o desenho. A usinagem remove a camada interna mais sujeita a defeitos e leva o tubo às dimensões finais.</p>
+
+<p>É o processo usual para ligas fundidas resistentes ao calor, como as classes HH, HK e HP da norma ASTM A297, e para tubos destinados a serviço sob pressão em alta temperatura. Para entender as diferenças entre essas classes, veja o guia sobre <a href="/blog/astm-a297-hk-hh-hp-diferencas">ASTM A297: classes HH, HK e HP</a>.</p>
+
+<h2>Como é fabricado um tubo soldado</h2>
+
+<p>O tubo soldado parte de uma chapa ou tira laminada, que é conformada em formato cilíndrico. As bordas são unidas por uma solda longitudinal, com ou sem metal de adição. A norma aplicável pode exigir tratamento térmico, inspeção da solda e ensaios depois da fabricação. Para aço inoxidável, uma referência muito usada é a ASTM A312, que cobre tubos austeníticos soldados e sem costura.</p>
+
+<p>É uma solução consolidada, com grande oferta de diâmetros e espessuras padronizados. Atende bem muitos processos, como transporte de fluidos, trocadores de calor e indústrias química e de alimentos, sempre dentro dos limites de temperatura e pressão que a liga e a norma permitem.</p>
+
+<h2>Comparativo entre os dois tubos</h2>
+
+<ul>
+  <li><strong>Fabricação:</strong> o centrifugado é vazado em molde giratório e usinado; o soldado vem de chapa conformada com solda longitudinal.</li>
+  <li><strong>Costura:</strong> o centrifugado não tem costura; o soldado tem solda longitudinal.</li>
+  <li><strong>Ligas:</strong> o centrifugado usa ligas fundidas, incluindo as resistentes ao calor (HH, HK, HP); o soldado usa ligas laminadas, como 304, 316 e 310.</li>
+  <li><strong>Espessura de parede:</strong> o centrifugado permite paredes espessas, conforme o projeto; o soldado depende das espessuras de chapa disponíveis no mercado.</li>
+  <li><strong>Dimensões:</strong> o centrifugado é feito sob medida, conforme o desenho; o soldado segue medidas padronizadas.</li>
+  <li><strong>Alta temperatura contínua:</strong> o centrifugado é indicado para serviço severo; o soldado é adequado até o limite da liga e da norma.</li>
+  <li><strong>Prazo e custo:</strong> o centrifugado é fabricado sob medida, com prazo definido na proposta; o soldado tem maior disponibilidade e custo de compra normalmente menor.</li>
+</ul>
+
+<h2>Temperatura e fluência</h2>
+
+<p>Em temperatura elevada, o metal submetido a carga constante se deforma lentamente ao longo do tempo. Esse fenômeno é a fluência, e é uma das principais causas de falha em tubos de fornos. As ligas fundidas resistentes ao calor foram desenvolvidas para trabalhar nessa condição, com composição pensada para resistir à fluência e à oxidação.</p>
+
+<p>As ligas laminadas comuns, como 304 e 316, têm limites de temperatura menores para uso contínuo com carga. A liga ASTM A297 HK amplia essa faixa, mas cada caso depende da atmosfera e do esforço. Para comparar as ligas, veja o guia sobre <a href="/blog/ligas-304-316-310-alta-temperatura">ligas 304, 316 e 310 para alta temperatura</a>.</p>
+
+<p>No tubo soldado, a região da solda também precisa ser considerada. Ela pode ter estrutura e comportamento diferentes do restante da parede, e por isso a qualificação do procedimento de soldagem faz parte da especificação.</p>
+
+<h2>Estrutura do material e vida útil</h2>
+
+<p>A forma como o metal solidifica influencia o desempenho. No tubo centrifugado, a solidificação a partir da parede do molde costuma gerar uma estrutura de grãos colunares no sentido da espessura, o que é favorável em alta temperatura. Já o tubo soldado, feito de material laminado, tem estrutura mais uniforme no sentido da chapa, mas com a zona da solda como ponto de atenção.</p>
+
+<h2>Pressão e espessura de parede</h2>
+
+<p>Quando o tubo trabalha com pressão interna ou externa, a espessura de parede e a resistência da liga em temperatura definem a segurança. A fundição centrífuga permite fabricar paredes espessas sem costura, o que interessa em serviços de pressão em alta temperatura. Para pressões moderadas e temperaturas mais baixas, o tubo soldado dimensionado pela norma costuma atender. O cálculo deve ser feito pelo projetista do equipamento, com base nos dados reais de operação.</p>
+
+<h2>Atmosfera agressiva: o que mais muda a escolha</h2>
+
+<p>Temperatura não é o único fator. A atmosfera dentro e fora do tubo pode ser oxidante, redutora, carburante ou conter enxofre, e cada uma ataca o metal de um jeito. Em fornos de tratamento térmico e na petroquímica, a carburização e a oxidação são causas frequentes de desgaste. Muitas vezes a escolha da liga pesa mais do que o processo de fabricação, e por isso é preciso informar a atmosfera ao pedir um orçamento.</p>
+
+<h2>Custo: compra, vida útil e parada</h2>
+
+<p>O tubo soldado costuma ter preço de compra menor e entrega mais rápida, porque há medidas padronizadas no mercado. O tubo centrifugado é fabricado sob medida e tende a ter custo inicial maior. A conta correta compara a vida útil esperada com o custo de uma parada para troca. Quando a condição de serviço é severa, uma peça que dura mais pode sair mais barata ao longo do tempo.</p>
+
+<h2>Quando o tubo centrifugado costuma compensar</h2>
+
+<ul>
+  <li>Temperatura elevada e contínua, com carga.</li>
+  <li>Atmosfera agressiva, como carburante ou oxidante forte.</li>
+  <li>Necessidade de parede espessa e sem costura.</li>
+  <li>Dimensões fora do padrão de mercado.</li>
+  <li>Parada de linha com custo alto.</li>
+</ul>
+
+<h2>Quando o tubo soldado costuma bastar</h2>
+
+<ul>
+  <li>Temperatura e pressão moderadas, dentro dos limites da liga.</li>
+  <li>Medidas padronizadas disponíveis no mercado.</li>
+  <li>Necessidade de entrega rápida.</li>
+  <li>Custo de parada baixo e orçamento de compra mais apertado.</li>
+</ul>
+
+<h2>Erros comuns ao especificar tubos</h2>
+
+<ul>
+  <li>Decidir só pelo preço de compra.</li>
+  <li>Copiar a especificação de uma peça antiga sem conferir se a condição de serviço mudou.</li>
+  <li>Não informar a temperatura máxima e a atmosfera de operação.</li>
+  <li>Esquecer tolerâncias de usinagem e acabamento no desenho.</li>
+  <li>Não pedir os certificados e ensaios exigidos pelo cliente final.</li>
+</ul>
+
+<h2>O que informar para pedir orçamento</h2>
+
+<ul>
+  <li>Desenho ou dimensões: diâmetro, espessura e comprimento.</li>
+  <li>Liga desejada ou a condição de serviço, para a engenharia indicar.</li>
+  <li>Temperatura máxima e atmosfera de operação.</li>
+  <li>Carga, pressão e tipo de esforço.</li>
+  <li>Quantidade e prazo.</li>
+  <li>Normas, ensaios e certificados exigidos.</li>
+</ul>
+
+<p>O guia <a href="/blog/como-pedir-orcamento-peca-sob-medida-aco-inox">como pedir orçamento de peça sob medida em aço inox</a> detalha cada item.</p>
+
+<h2>Controle de qualidade</h2>
+
+<p>Conforme o projeto, a verificação pode envolver análise química, dureza, inspeção dimensional, líquido penetrante e gamagrafia. Os ensaios e os registros que acompanham a peça devem ser combinados na proposta, de acordo com a exigência do seu cliente ou da sua auditoria.</p>
+
+<h2>Como a Aceros pode ajudar</h2>
+
+<p>A Aceros fabrica tubos de aço inox e de ligas resistentes ao calor por fundição centrífuga, sob medida e conforme o desenho técnico. A engenharia avalia a condição de serviço, indica a liga e prepara a proposta. Conheça a página de <a href="/tubos-de-aco-inox">tubos de aço inox sob medida</a>, entenda a <a href="/fundicao-centrifugada">fundição centrífuga</a> e veja os <a href="/certificados">certificados da empresa</a>. Para falar com a engenharia, use a página de <a href="/contato">contato</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+
+<h3>Tubo centrifugado é melhor que tubo soldado?</h3>
+<p>Não existe um melhor para todos os casos. O centrifugado se destaca em serviço severo, com alta temperatura e carga. O soldado atende bem aplicações mais simples. A escolha depende da condição de serviço.</p>
+
+<h3>O tubo centrifugado tem costura?</h3>
+<p>Não. Ele é formado em uma única peça, sem solda longitudinal.</p>
+
+<h3>Que ligas podem ser usadas em tubos centrifugados?</h3>
+<p>Ligas fundidas resistentes ao calor, como as classes HH, HK, HN, HP e HU, e ligas com alto teor de tungstênio e cobalto, das normas ASTM A297 e ASTM A743, além de outras conforme o projeto.</p>
+
+<h3>O tubo centrifugado é usinado?</h3>
+<p>Sim, conforme o desenho técnico, para levar a peça às dimensões e ao acabamento especificados.</p>
+
+<h3>A Aceros fabrica tubos sob medida?</h3>
+<p>Sim, conforme desenho técnico, diâmetro, espessura e comprimento.</p>
+
+<h3>Como pedir orçamento de tubos?</h3>
+<p>Envie o desenho ou as dimensões, a temperatura de trabalho, a atmosfera, a quantidade e as normas exigidas pela página de <a href="/contato">contato</a>.</p>
+
+<h2>Fontes</h2>
+
+<ul>
+  <li>ASTM A297: peças fundidas de aço resistentes ao calor, ligas ferro-cromo e ferro-cromo-níquel.</li>
+  <li>ASTM A743: peças fundidas de aço inoxidável ferro-cromo e ferro-cromo-níquel, resistentes à corrosão, para uso geral.</li>
+  <li>ASTM A312: tubos de aço inoxidável austenítico, soldados e sem costura.</li>
+</ul>
+
+<p><strong>Nota técnica:</strong> as informações são gerais. A especificação final depende da temperatura, da atmosfera, dos esforços e das condições reais de operação.</p>
+`,
+  },
+  {
     slug: 'como-escolher-fornecedor-pecas-aco-inox-sob-medida',
     titulo: 'Como escolher um fornecedor de peças de aço inox sob medida: 7 perguntas antes de contratar',
     descricao:

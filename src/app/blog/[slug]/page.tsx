@@ -13,6 +13,7 @@ export function generateStaticParams() {
 
 const seoTitles: Record<string, string> = {
   'como-escolher-fornecedor-pecas-aco-inox-sob-medida': 'Como escolher fornecedor de peças de aço inox sob medida',
+  'tubos-centrifugados-ou-tubos-soldados-quando-escolher': 'Tubos centrifugados ou soldados: quando escolher cada um',
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

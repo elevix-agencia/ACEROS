@@ -35,6 +35,7 @@ Siderurgia, mineração, galvanização por imersão a quente (CGL), tratamento 
 ## Blog
 
 - [Blog Aceros](https://aceros.com.br/blog): Conteúdo técnico sobre centrifugação, ligas e aplicações industriais.
+- [Tubos centrifugados ou tubos soldados: quando escolher cada um](https://aceros.com.br/blog/tubos-centrifugados-ou-tubos-soldados-quando-escolher): Diferenças de fabricação, temperatura, pressão e custo entre tubo centrifugado e tubo soldado, e quando cada um compensa em fornos e processos industriais.
 - [Como escolher um fornecedor de peças de aço inox sob medida: 7 perguntas antes de contratar](https://aceros.com.br/blog/como-escolher-fornecedor-pecas-aco-inox-sob-medida): Sete perguntas para fazer antes de contratar um fornecedor de peças, tubos e buchas sob medida em aço inox e comparar propostas com segurança.
 - [Como pedir orçamento de peça sob medida em aço inox: o que enviar](https://aceros.com.br/blog/como-pedir-orcamento-peca-sob-medida-aco-inox): O que informar ao pedir orçamento de tubos, buchas e peças sob medida em aço inox para receber uma resposta mais rápida e sem retrabalho.
 - [Sink Roll: como escolher a liga para linhas de galvanização](https://aceros.com.br/blog/sink-roll-como-escolher-liga): Critérios de seleção da liga do Sink Roll conforme o banho, a temperatura, a geometria e o regime de operação da linha.
