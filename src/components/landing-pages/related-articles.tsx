@@ -34,6 +34,11 @@ const articles: Record<string, Article> = {
     title: 'Buchas para Sink Roll: critérios de especificação e fabricação',
     category: 'Aplicações',
   },
+  tubos: {
+    slug: 'tubos-centrifugados-ou-tubos-soldados-quando-escolher',
+    title: 'Tubos centrifugados ou tubos soldados: quando escolher cada um',
+    category: 'Processo',
+  },
   ligas: {
     slug: 'ligas-304-316-310-alta-temperatura',
     title: 'Ligas 304, 316 e 310 para alta temperatura: qual escolher',
@@ -42,11 +47,11 @@ const articles: Record<string, Article> = {
 };
 
 const byPath: Record<string, Array<keyof typeof articles>> = {
-  '/tubos-de-aco-inox': ['ligas', 'fundicao', 'orcamento'],
+  '/tubos-de-aco-inox': ['tubos', 'ligas', 'fundicao'],
   '/bucha-de-aco-inox': ['bucha', 'ligas', 'orcamento'],
   '/rolos-de-forno': ['astm', 'ligas', 'orcamento'],
   '/sink-rolls': ['sinkRollLiga', 'bucha', 'orcamento'],
-  '/fundicao-centrifugada': ['fundicao', 'astm', 'orcamento'],
+  '/fundicao-centrifugada': ['fundicao', 'tubos', 'orcamento'],
 };
 
 const home: Array<keyof typeof articles> = ['orcamento', 'sinkRollLiga', 'fundicao'];
